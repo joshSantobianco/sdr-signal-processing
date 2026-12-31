@@ -1,0 +1,19 @@
+# Python bytecode and testing artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local virtual environments and editor files
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+# Local capture data (can be large)
+*.iq
+*.cfile
+*.cu8
+*.cs8
