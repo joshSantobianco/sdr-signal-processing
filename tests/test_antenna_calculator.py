@@ -49,9 +49,9 @@ class TestCalculateDipole(unittest.TestCase):
         with patch("builtins.input", return_value="100"):
             with redirect_stdout(io.StringIO()) as output:
                 main()
-        self.assertIn("3.000 m", output.getvalue())
-        self.assertIn("1.500 m", output.getvalue())
-        self.assertIn("75.000 cm", output.getvalue())
+        self.assertIn("3.0000 m", output.getvalue())
+        self.assertIn("1.5000 m", output.getvalue())
+        self.assertIn("75.00 cm", output.getvalue())
 
     def test_cli_invalid_input(self):
         with patch("builtins.input", side_effect=["0", "100"]):
