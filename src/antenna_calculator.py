@@ -50,17 +50,22 @@ def calculate_dipole(
 
 def main() -> None:
     """Prompt for a frequency and display theoretical dipole dimensions."""
-    try:
-        frequency_mhz = input("Enter frequency in MHz: ")
-        full_wavelength, half_wavelength, dipole_length_cm = calculate_dipole(
-            frequency_mhz
-        )
+    while True:
+        try:
+            frequency_mhz = input("Enter frequency in MHz: ")
+            
+            full_wavelength, half_wavelength, dipole_length_cm = calculate_dipole(
+                frequency_mhz
+            )
+    
+            print(f"Full wavelength: {full_wavelength:.4f} m")
+            print(f"Half wavelength: {half_wavelength:.4f} m")
+            print(f"Individual dipole element length: {dipole_length_cm:.2f} cm")
 
-        print(f"Full wavelength: {full_wavelength:.4f} m")
-        print(f"Half wavelength: {half_wavelength:.4f} m")
-        print(f"Individual dipole element length: {dipole_length_cm:.2f} cm")
-    except ValueError as error:
-        print(f"Error: {error}")
+            break
+            
+        except ValueError as error:
+            print(f"Error: {error}")
 
 
 if __name__ == "__main__":
