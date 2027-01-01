@@ -62,7 +62,7 @@ class TestCalculateDipole(unittest.TestCase):
             "Frequency must be finite and greater than 0.",
             output.getvalue()
         )
-        self.assertIn("3.000 m", output.getvalue())
+        self.assertIn("3.0000 m", output.getvalue())
 
 
 if __name__ == "__main__":
